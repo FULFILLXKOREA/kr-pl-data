@@ -1,8 +1,12 @@
 #EXTM3U
 KBS1,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs1
+KBS1-02,http://141.164.53.195/live/get_channel.php?channel=kbs1
 KBS2,http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2
+KBS2-02,http://141.164.53.195/live/get_channel.php?channel=kbs2
 SBS,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs
+SBS-02,http://141.164.53.195/live/get_channel.php?channel=sbs
 MBC,http://43.164.132.11/kakaotv/get_channel.php?channel=mbc
+MBC-02,http://141.164.53.195/live/get_channel.php?channel=mbc
 KBSWorld,http://koreatv.dothome.co.kr/kbsworld.php
 KBSStory,http://koreatv.dothome.co.kr/kbsstory.php
 KBSLife,http://koreatv.dothome.co.kr/kbslife.php
@@ -94,6 +98,7 @@ SPOTV Prime-2,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime
 SPOTV Prime 2-2,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime2
 SPOTV Prime 1-2,http://43.164.132.11/kakaotv/get_channel.php?channel=spotv_prime1
 SBS PLUS-2,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_plus
+오디세우스의 귀환 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오디세우스의 귀환_본편.m3u8
 가방을 든 남자 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가방을 든 남자_본편.m3u8
 더 웨이 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/더 웨이_본편.m3u8
 인 더 그레이 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/인 더 그레이_본편.m3u8
@@ -193,8 +198,8 @@ SBS PLUS-2,http://43.164.132.11/kakaotv/get_channel.php?channel=sbs_plus
 뉴 뮤턴트: 인피니티 프로젝트 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/뉴 뮤턴트_ 인피니티 프로젝트_본편.m3u8
 왓 맨 원트 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/왓 맨 원트_본편.m3u8
 라스트 하우스 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라스트 하우스_본편.m3u8
-사랑이 지나간 자리 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 지나간 자리_본편.m3u8
 데드 캠프  (모음) 6 본편,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데드 캠프  (모음)_6 본편.m3u8
+라이어 제11회 26/12/05,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제11회 26_12_05.m3u8
 굿파트너2 제5회 26/12/04,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제5회 26_12_04.m3u8
 욕망의 덫 제72회 26/12/04,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제72회 26_12_04.m3u8
 엄마가 미쳤어요 제49회 26/12/04,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제49회 26_12_04.m3u8
@@ -211,7 +216,6 @@ KBS 드라마스페셜 2026 사운드:트랙 제5회 26/12/03,https://file-12539
 파이널 테이블 최종회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이블_최종회 26_11_29.m3u8
 문무 제6회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제6회 26_11_29.m3u8
 사랑이 온다 제35회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제35회 26_11_29.m3u8
-라이어 제10회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제10회 26_11_29.m3u8
 반지의 제왕: 힘의 반지 시즌3 최종회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/반지의 제왕_ 힘의 반지 시즌3_최종회 26_11_25.m3u8
 재혼 황후 최종회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/재혼 황후_최종회 26_11_25.m3u8
 여름방학 최종회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/여름방학_최종회 26_11_25.m3u8
@@ -245,6 +249,7 @@ KBS 드라마스페셜 2026 사운드:트랙 제5회 26/12/03,https://file-12539
 들쥐 최종회 26/08/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_최종회 26_08_29.m3u8
 한반도-격동의 남과 북 제5회 26/08/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/한반도-격동의 남과 북_제5회 26_08_25.m3u8
 오싹한 연애 최종회 26/08/23,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_최종회 26_08_23.m3u8
+라이어 제10회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제10회 26_11_29.m3u8
 굿파트너2 제4회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제4회 26_11_28.m3u8
 욕망의 덫 제71회 26/12/03,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제71회 26_12_03.m3u8
 엄마가 미쳤어요 제48회 26/12/02,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/엄마가 미쳤어요_제48회 26_12_02.m3u8
@@ -261,7 +266,6 @@ KBS 드라마스페셜 2026 사운드:트랙 제4회 26/12/02,https://file-12539
 파이널 테이블 제11회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/파이널 테이블_제11회 26_11_29.m3u8
 문무 제5회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제5회 26_11_28.m3u8
 사랑이 온다 제34회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제34회 26_11_28.m3u8
-라이어 제9회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/라이어_제9회 26_11_28.m3u8
 반지의 제왕: 힘의 반지 시즌3 제7회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/반지의 제왕_ 힘의 반지 시즌3_제7회 26_11_25.m3u8
 재혼 황후 제9회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/재혼 황후_제9회 26_11_25.m3u8
 여름방학 제9회 26/11/24,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/여름방학_제9회 26_11_24.m3u8
@@ -294,6 +298,7 @@ KBS 드라마스페셜 2026 사운드:트랙 제4회 26/12/02,https://file-12539
 들쥐 제9회 26/08/29,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/들쥐_제9회 26_08_29.m3u8
 한반도-격동의 남과 북 제4회 26/08/18,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/한반도-격동의 남과 북_제4회 26_08_18.m3u8
 오싹한 연애 제11회 26/08/22,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/오싹한 연애_제11회 26_08_22.m3u8
+깡촌캉스2 제3회 26/12/05,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제3회 26_12_05.m3u8
 금타는 금요일 제47회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제47회 26_11_28.m3u8
 무엇이든 해줄지니 - 비서진 제13회 26/12/05,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 해줄지니 - 비서진_제13회 26_12_05.m3u8
 나 혼자 산다 제708회 26/12/05,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나 혼자 산다_제708회 26_12_05.m3u8
@@ -388,12 +393,12 @@ TV 동물농장 제452회 26/11/29,https://file-1253962976.cos.ap-nanjing.myqclo
 불후의 명곡 제753회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제753회 26_11_28.m3u8
 강철지구 제104회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제104회 26_11_28.m3u8
 놀라운 토요일 제450회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제450회 26_11_28.m3u8
-깡촌캉스2 제2회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제2회 26_11_28.m3u8
 47회 청룡영화상 제2회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/47회 청룡영화상_제2회 26_11_25.m3u8
 IDOL'S TABLE (아이돌스 테이블) 제8회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/IDOL'S TABLE (아이돌스 테이블)_제8회 26_11_25.m3u8
 데블스 플랜: 데드 어게인 최종회 26/11/24,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜_ 데드 어게인_최종회 26_11_24.m3u8
 상남자의 여행법 in 마나도 제4회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/상남자의 여행법 in 마나도_제4회 26_11_25.m3u8
 ENA 케이팝업 차트쇼 제26회 26/11/24,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/ENA 케이팝업 차트쇼_제26회 26_11_24.m3u8
+깡촌캉스2 제2회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제2회 26_11_28.m3u8
 금타는 금요일 제46회 26/11/21,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/금타는 금요일_제46회 26_11_21.m3u8
 무엇이든 해줄지니 - 비서진 제12회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 해줄지니 - 비서진_제12회 26_11_28.m3u8
 나 혼자 산다 제707회 26/11/28,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나 혼자 산다_제707회 26_11_28.m3u8
@@ -485,7 +490,6 @@ TV 동물농장 제451회 26/11/22,https://file-1253962976.cos.ap-nanjing.myqclo
 불후의 명곡 제752회 26/11/21,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제752회 26_11_21.m3u8
 강철지구 제103회 26/11/21,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제103회 26_11_21.m3u8
 놀라운 토요일 제449회 26/11/21,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제449회 26_11_21.m3u8
-깡촌캉스2 제1회 26/11/21,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/깡촌캉스2_제1회 26_11_21.m3u8
 47회 청룡영화상 제1회 26/11/25,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/47회 청룡영화상_제1회 26_11_25.m3u8
 IDOL'S TABLE (아이돌스 테이블) 제7회 26/11/18,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/IDOL'S TABLE (아이돌스 테이블)_제7회 26_11_18.m3u8
 데블스 플랜: 데드 어게인 제13회 26/11/24,https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데블스 플랜_ 데드 어게인_제13회 26_11_24.m3u8
