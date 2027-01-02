@@ -183,6 +183,8 @@ https://199.168.143.75:18141/live/spotv_prime2.m3u8?key=a250230a2338800d38763d76
 https://199.168.143.75:18141/live/spotv_prime1.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
 #EXTINF:-1 tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/SBSPLUS.png" group-title="한국-생방송2",SBS PLUS-2
 https://199.168.143.75:18141/live/sbs_plus.m3u8?key=a250230a2338800d38763d761083e047f67897af01318390dd9599b0f170cdd7
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52523.jpg" group-title="영화",어벤져스: 둠스데이 본편
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/어벤져스_ 둠스데이_본편.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52495.jpg" group-title="영화",밤을 기다리는 사람들 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/밤을 기다리는 사람들_본편.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52490.jpg" group-title="영화",이터널 리턴 본편
@@ -381,18 +383,24 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/명탐정 코난
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/귀객_본편.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52079.jpg" group-title="영화",가족은 아니고 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족은 아니고_본편.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52080.jpg" group-title="영화",사카모토 데이즈 본편
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사카모토 데이즈_본편.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/39476.jpg" group-title="영화",해리 포터와 마법사의 돌 제1회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/해리 포터와 마법사의 돌_제1회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52146.jpg" group-title="영화",데드 캠프  (모음) 6 본편
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/데드 캠프  (모음)_6 본편.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52316.jpg" group-title="드라마(다시보기)",신의 구슬 제9회 27/01/03
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제9회 27_01_03.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제14회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제14회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52362.jpg" group-title="드라마(다시보기)",너의 그라운드 제4회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/너의 그라운드_제4회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52315.jpg" group-title="드라마(다시보기)",기프트 제9회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제9회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 몰아보기 26/12/27
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_몰아보기 26_12_27.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제44회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제44회 27_01_02.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52443.jpg" group-title="드라마(다시보기)",가족계획 시즌2 제5회 27/01/02
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족계획 시즌2_제5회 27_01_02.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52362.jpg" group-title="드라마(다시보기)",너의 그라운드 제3회 27/01/01
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/너의 그라운드_제3회 27_01_01.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제13회 27/01/01
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제13회 27_01_01.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51899.jpg" group-title="드라마(다시보기)",욕망의 덫 제90회 27/01/01
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제90회 27_01_01.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52003.jpg" group-title="드라마(다시보기)",엄마가 미쳤어요 제70회 27/01/01
@@ -405,14 +413,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무한상사_ �
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/두번째 시그널_최종회 26_12_29.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52350.jpg" group-title="드라마(다시보기)",대리수능 최종회 26/12/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/대리수능_최종회 26_12_28.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52316.jpg" group-title="드라마(다시보기)",신의 구슬 제8회 26/12/28
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제8회 26_12_28.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52315.jpg" group-title="드라마(다시보기)",기프트 제8회 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제8회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 몰아보기 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_몰아보기 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제43회 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제43회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52470.jpg" group-title="드라마(다시보기)",에밀리, 파리에 가다 시즌6 최종회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/에밀리, 파리에 가다 시즌6_최종회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52380.jpg" group-title="드라마(다시보기)",천천히 강렬하게 최종회 26/12/25
@@ -487,12 +487,20 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/그래, 이혼�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/메이드 인 코리아 시즌2_최종회 26_09_23.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51868.jpg" group-title="드라마(다시보기)",재벌X형사 2 최종회 26/09/19
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/재벌X형사 2_최종회 26_09_19.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52316.jpg" group-title="드라마(다시보기)",신의 구슬 제8회 26/12/28
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제8회 26_12_28.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제13회 27/01/01
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제13회 27_01_01.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52362.jpg" group-title="드라마(다시보기)",너의 그라운드 제3회 27/01/01
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/너의 그라운드_제3회 27_01_01.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52315.jpg" group-title="드라마(다시보기)",기프트 제8회 26/12/27
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제8회 26_12_27.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제14회 26/12/20
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제14회 26_12_20.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제43회 26/12/27
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제43회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52443.jpg" group-title="드라마(다시보기)",가족계획 시즌2 제4회 26/12/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/가족계획 시즌2_제4회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52362.jpg" group-title="드라마(다시보기)",너의 그라운드 제2회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/너의 그라운드_제2회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52226.jpg" group-title="드라마(다시보기)",굿파트너2 제12회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/굿파트너2_제12회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51899.jpg" group-title="드라마(다시보기)",욕망의 덫 제89회 26/12/30
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/욕망의 덫_제89회 26_12_30.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52003.jpg" group-title="드라마(다시보기)",엄마가 미쳤어요 제69회 26/12/31
@@ -505,14 +513,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무한상사_ �
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/두번째 시그널_제7회 26_12_23.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52350.jpg" group-title="드라마(다시보기)",대리수능 제9회 26/12/28
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/대리수능_제9회 26_12_28.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52316.jpg" group-title="드라마(다시보기)",신의 구슬 제7회 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/신의 구슬_제7회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52315.jpg" group-title="드라마(다시보기)",기프트 제7회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/기프트_제7회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52223.jpg" group-title="드라마(다시보기)",문무 제14회 26/12/20
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/문무_제14회 26_12_20.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51865.jpg" group-title="드라마(다시보기)",사랑이 온다 제42회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사랑이 온다_제42회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52470.jpg" group-title="드라마(다시보기)",에밀리, 파리에 가다 시즌6 제9회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/에밀리, 파리에 가다 시즌6_제9회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52380.jpg" group-title="드라마(다시보기)",천천히 강렬하게 제21회 26/12/25
@@ -587,6 +587,30 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/그래, 이혼�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/메이드 인 코리아 시즌2_제5회 26_09_23.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51868.jpg" group-title="드라마(다시보기)",재벌X형사 2 제13회 26/09/18
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/재벌X형사 2_제13회 26_09_18.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/39834.jpg" group-title="예능(다시보기)",전지적 참견 시점 제434회 27/01/03
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 참견 시점_제434회 27_01_03.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/37682.jpg" group-title="예능(다시보기)",살림하는 남자들 시즌2 제443회 27/01/03
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/살림하는 남자들 시즌2_제443회 27_01_03.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/28083.jpg" group-title="예능(다시보기)",강적들 제446회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제446회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52229.jpg" group-title="예능(다시보기)",니가 내라 독박투어 제9회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/니가 내라 독박투어_제9회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/46068.jpg" group-title="예능(다시보기)",아는 형님 제247회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/아는 형님_제247회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52504.jpg" group-title="예능(다시보기)",무한리필 선수촌 제1회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무한리필 선수촌_제1회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/27472.jpg" group-title="예능(다시보기)",불후의 명곡 제758회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제758회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/44738.jpg" group-title="예능(다시보기)",차트를 달리는 남자 제235회 25/12/20
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제235회 25_12_20.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제455회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제455회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52163.jpg" group-title="예능(다시보기)",지구마불 세계여행4 제11회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제11회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/47097.jpg" group-title="예능(다시보기)",나는 SOLO 그 후, 사랑은 계속된다(나솔사계) 제198회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나는 SOLO 그 후, 사랑은 계속된다(나솔사계)_제198회 27_01_02.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42290.jpg" group-title="예능(다시보기)",놀면 뭐하니? 제373회 27/01/02
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제373회 27_01_02.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52382.jpg" group-title="예능(다시보기)",미스&미스터 불타는 금요일 제4회 27/01/02
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스&미스터 불타는 금요일_제4회 27_01_02.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51486.jpg" group-title="예능(다시보기)",더 시즌즈-성시경의 고막남친 제38회 27/01/02
@@ -735,36 +759,20 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/대한민국 연
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/TV 동물농장_제456회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51374.jpg" group-title="예능(다시보기)",서프라이즈 미스터리 살롱 제45회 26/12/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/서프라이즈 미스터리 살롱_제45회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/47097.jpg" group-title="예능(다시보기)",나는 SOLO 그 후, 사랑은 계속된다(나솔사계) 제197회 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나는 SOLO 그 후, 사랑은 계속된다(나솔사계)_제197회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/50482.jpg" group-title="예능(다시보기)",속풀이쇼 동치미 제89회 26/12/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제89회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/39834.jpg" group-title="예능(다시보기)",전지적 참견 시점 제433회 26/12/27
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 참견 시점_제433회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52394.jpg" group-title="예능(다시보기)",40주년 2026 KBS 연예대상 제2회 26/12/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/40주년 2026 KBS 연예대상_제2회 26_12_27.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52474.jpg" group-title="예능(다시보기)",2026 KBS 국악대상 제1회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 KBS 국악대상_제1회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52444.jpg" group-title="예능(다시보기)",셰프들의 겨울방학 제2회 26/12/27
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/셰프들의 겨울방학_제2회 26_12_27.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/28083.jpg" group-title="예능(다시보기)",강적들 제445회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제445회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52242.jpg" group-title="예능(다시보기)",영민씨와 대단한 친구들 시즌2 제11회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/영민씨와 대단한 친구들 시즌2_제11회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42290.jpg" group-title="예능(다시보기)",놀면 뭐하니? 제372회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제372회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/27472.jpg" group-title="예능(다시보기)",불후의 명곡 제757회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제757회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/49454.jpg" group-title="예능(다시보기)",강철지구 제108회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제108회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제454회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제454회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52163.jpg" group-title="예능(다시보기)",지구마불 세계여행4 제10회 26/12/26
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제10회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52322.jpg" group-title="예능(다시보기)",스파크업:모두의 에너지 제4회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제4회 26_12_26.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/44738.jpg" group-title="예능(다시보기)",차트를 달리는 남자 제235회 25/12/20
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제235회 25_12_20.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51979.jpg" group-title="예능(다시보기)",무엇이든 해줄지니 - 비서진 제16회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 해줄지니 - 비서진_제16회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52468.jpg" group-title="예능(다시보기)",2027 서울 세계 청년대회 THE WAY 함께 걷는 길 제1회 26/12/25
@@ -779,14 +787,28 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 SBS 가요�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/성탄특집 K-입소리 콘서트_제1회 26_12_25.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52439.jpg" group-title="예능(다시보기)",버추얼 토크쇼 V+ 음악중심 제2회 26/12/25
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/버추얼 토크쇼 V+ 음악중심_제2회 26_12_25.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42092.jpg" group-title="예능(다시보기)",구해줘! 홈즈 제385회 26/12/25
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/구해줘! 홈즈_제385회 26_12_25.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52463.jpg" group-title="예능(다시보기)",2026 전국 스피드스케이팅 선수권대회 제2회 26/12/25
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 전국 스피드스케이팅 선수권대회_제2회 26_12_25.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52437.jpg" group-title="예능(다시보기)",끼리끼리2 제2회 26/12/25
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/끼리끼리2_제2회 26_12_25.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/49668.jpg" group-title="예능(다시보기)",이혼숙려캠프 제114회 26/12/25
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이혼숙려캠프_제114회 26_12_25.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/39834.jpg" group-title="예능(다시보기)",전지적 참견 시점 제433회 26/12/27
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 참견 시점_제433회 26_12_27.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/37682.jpg" group-title="예능(다시보기)",살림하는 남자들 시즌2 제442회 26/12/20
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/살림하는 남자들 시즌2_제442회 26_12_20.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/28083.jpg" group-title="예능(다시보기)",강적들 제445회 26/12/26
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제445회 26_12_26.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52229.jpg" group-title="예능(다시보기)",니가 내라 독박투어 제8회 26/12/19
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/니가 내라 독박투어_제8회 26_12_19.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/46068.jpg" group-title="예능(다시보기)",아는 형님 제246회 26/12/19
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/아는 형님_제246회 26_12_19.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/27472.jpg" group-title="예능(다시보기)",불후의 명곡 제757회 26/12/26
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제757회 26_12_26.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/44738.jpg" group-title="예능(다시보기)",차트를 달리는 남자 제234회 25/12/13
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제234회 25_12_13.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제454회 26/12/26
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제454회 26_12_26.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52163.jpg" group-title="예능(다시보기)",지구마불 세계여행4 제10회 26/12/26
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제10회 26_12_26.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/47097.jpg" group-title="예능(다시보기)",나는 SOLO 그 후, 사랑은 계속된다(나솔사계) 제197회 26/12/27
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나는 SOLO 그 후, 사랑은 계속된다(나솔사계)_제197회 26_12_27.m3u8
+#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42290.jpg" group-title="예능(다시보기)",놀면 뭐하니? 제372회 26/12/26
+https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제372회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52382.jpg" group-title="예능(다시보기)",미스&미스터 불타는 금요일 제3회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/미스&미스터 불타는 금요일_제3회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51486.jpg" group-title="예능(다시보기)",더 시즌즈-성시경의 고막남친 제37회 26/12/26
@@ -923,34 +945,18 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/사장님 귀는
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/TV 동물농장_제455회 26_12_20.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51374.jpg" group-title="예능(다시보기)",서프라이즈 미스터리 살롱 제44회 26/12/21
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/서프라이즈 미스터리 살롱_제44회 26_12_21.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/47097.jpg" group-title="예능(다시보기)",나는 SOLO 그 후, 사랑은 계속된다(나솔사계) 제196회 26/12/18
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/나는 SOLO 그 후, 사랑은 계속된다(나솔사계)_제196회 26_12_18.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/50482.jpg" group-title="예능(다시보기)",속풀이쇼 동치미 제88회 26/12/20
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/속풀이쇼 동치미_제88회 26_12_20.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/39834.jpg" group-title="예능(다시보기)",전지적 참견 시점 제432회 26/12/20
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/전지적 참견 시점_제432회 26_12_20.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52394.jpg" group-title="예능(다시보기)",40주년 2026 KBS 연예대상 제1회 26/12/26
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/40주년 2026 KBS 연예대상_제1회 26_12_26.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52444.jpg" group-title="예능(다시보기)",셰프들의 겨울방학 제1회 26/12/20
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/셰프들의 겨울방학_제1회 26_12_20.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/28083.jpg" group-title="예능(다시보기)",강적들 제444회 26/12/19
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강적들_제444회 26_12_19.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52242.jpg" group-title="예능(다시보기)",영민씨와 대단한 친구들 시즌2 제10회 26/12/19
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/영민씨와 대단한 친구들 시즌2_제10회 26_12_19.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42290.jpg" group-title="예능(다시보기)",놀면 뭐하니? 제371회 26/12/19
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀면 뭐하니__제371회 26_12_19.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/27472.jpg" group-title="예능(다시보기)",불후의 명곡 제756회 26/12/19
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/불후의 명곡_제756회 26_12_19.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/49454.jpg" group-title="예능(다시보기)",강철지구 제107회 26/12/19
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/강철지구_제107회 26_12_19.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/40131.jpg" group-title="예능(다시보기)",놀라운 토요일 제453회 26/12/19
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/놀라운 토요일_제453회 26_12_19.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52163.jpg" group-title="예능(다시보기)",지구마불 세계여행4 제9회 26/12/19
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/지구마불 세계여행4_제9회 26_12_19.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52322.jpg" group-title="예능(다시보기)",스파크업:모두의 에너지 제3회 26/12/19
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/스파크업_모두의 에너지_제3회 26_12_19.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/44738.jpg" group-title="예능(다시보기)",차트를 달리는 남자 제234회 25/12/13
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/차트를 달리는 남자_제234회 25_12_13.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/51979.jpg" group-title="예능(다시보기)",무엇이든 해줄지니 - 비서진 제15회 26/12/19
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/무엇이든 해줄지니 - 비서진_제15회 26_12_19.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52456.jpg" group-title="예능(다시보기)",도시여자대피소 시즌2 제3회 26/12/23
@@ -961,14 +967,6 @@ https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/연말특선예�
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 SBS 가요대전 30th_제2회 26_12_25.m3u8
 #EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52439.jpg" group-title="예능(다시보기)",버추얼 토크쇼 V+ 음악중심 제1회 26/12/18
 https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/버추얼 토크쇼 V+ 음악중심_제1회 26_12_18.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/42092.jpg" group-title="예능(다시보기)",구해줘! 홈즈 제384회 26/12/18
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/구해줘! 홈즈_제384회 26_12_18.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52463.jpg" group-title="예능(다시보기)",2026 전국 스피드스케이팅 선수권대회 제1회 26/12/24
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/2026 전국 스피드스케이팅 선수권대회_제1회 26_12_24.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/52437.jpg" group-title="예능(다시보기)",끼리끼리2 제1회 26/12/17
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/끼리끼리2_제1회 26_12_17.m3u8
-#EXTINF:-1 tvg-logo="https://www.kdrama.pw/img/videos/200x285/49668.jpg" group-title="예능(다시보기)",이혼숙려캠프 제113회 26/12/18
-https://file-1253962976.cos.ap-nanjing.myqcloud.com/m3u8_kdrama/이혼숙려캠프_제113회 26_12_18.m3u8
 #EXTINF:-1 tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="연변방송",延边卫视频道
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-logo="https://app-korealive-1253962976.cos.ap-nanjing.myqcloud.com/logo/YBTV-1%E6%9C%9D%E9%B2%9C%E8%AF%AD.png" group-title="연변방송",YBTV-1 朝鲜语综合频道
